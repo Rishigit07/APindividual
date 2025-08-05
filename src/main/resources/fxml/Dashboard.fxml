@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="654.0" prefWidth="609.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.studentregistration.controller.DashboardController">
+   <top>
+      <VBox prefHeight="111.0" prefWidth="729.0" styleClass="header">
+         <children>
+            <Label fx:id="welcomeLabel" styleClass="welcome-label" text="Welcome, Student!">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label fx:id="statsLabel" styleClass="stats-label" text="Registered Courses: 0 | Total Credits: 0" />
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </VBox>
+   </top>
+   <left>
+      <VBox alignment="CENTER" prefHeight="559.0" prefWidth="571.0" spacing="30.0" styleClass="dashboard-container" BorderPane.alignment="CENTER">
+         <children>
+            <Label alignment="CENTER" prefHeight="35.0" prefWidth="750.0" styleClass="dashboard-title" text="Dashboard">
+               <font>
+                  <Font name="Trebuchet MS Bold Italic" size="24.0" />
+               </font>
+            </Label>
+            <GridPane alignment="CENTER" hgap="20.0" vgap="20.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <Button fx:id="profileButton" maxHeight="80.0" maxWidth="200.0" minHeight="80.0" minWidth="200.0" styleClass="dashboard-button" text="Student Profile" GridPane.rowIndex="1" />
+                  <Button fx:id="registerCourseButton" alignment="CENTER" contentDisplay="CENTER" maxHeight="80.0" maxWidth="200.0" minHeight="80.0" minWidth="200.0" styleClass="dashboard-button" text="Register Course" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                  <Button fx:id="viewCoursesButton" maxHeight="80.0" maxWidth="200.0" minHeight="80.0" minWidth="200.0" styleClass="dashboard-button" text="View Courses" GridPane.rowIndex="6" />
+                  <Button fx:id="chartsButton" maxHeight="80.0" maxWidth="200.0" minHeight="80.0" minWidth="200.0" styleClass="dashboard-button" text="View Charts" GridPane.rowIndex="11" />
+                  <Button fx:id="logoutButton" maxHeight="80.0" maxWidth="200.0" minHeight="80.0" minWidth="200.0" styleClass="secondary-button" text="Logout" GridPane.columnIndex="1" GridPane.rowIndex="11" />
+                  <Button fx:id="exitButton" maxHeight="80.0" maxWidth="200.0" minHeight="80.0" minWidth="200.0" styleClass="danger-button" text="Exit Application" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+               </children>
+            </GridPane>
+         </children>
+         <padding>
+            <Insets bottom="50.0" left="50.0" right="50.0" top="50.0" />
+         </padding>
+      </VBox>
+   </left>
+</BorderPane>

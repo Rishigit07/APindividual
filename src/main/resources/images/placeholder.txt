@@ -1,0 +1,2 @@
+This folder contains application images.
+Place your background image here: 700x440px-infrastructure_college-building-1.jpg

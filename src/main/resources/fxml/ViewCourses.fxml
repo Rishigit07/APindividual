@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.studentregistration.controller.ViewCoursesController">
+   <center>
+      <VBox spacing="20.0" styleClass="view-courses-container">
+         <children>
+            <Label styleClass="title" text="My Registered Courses">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+            <Label fx:id="summaryLabel" styleClass="summary-label" text="Total Courses: 0 | Total Credits: 0" />
+            <TableView fx:id="registeredCoursesTable" styleClass="table-view">
+               <columns>
+                  <TableColumn fx:id="courseIdColumn" prefWidth="100.0" text="Course ID" />
+                  <TableColumn fx:id="courseNameColumn" prefWidth="200.0" text="Course Name" />
+                  <TableColumn fx:id="instructorColumn" prefWidth="150.0" text="Instructor" />
+                  <TableColumn fx:id="creditsColumn" prefWidth="80.0" text="Credits" />
+                  <TableColumn fx:id="scheduleColumn" prefWidth="180.0" text="Schedule" />
+               </columns>
+            </TableView>
+            <Label fx:id="messageLabel" styleClass="message" />
+            <HBox alignment="CENTER" spacing="15.0">
+               <children>
+                  <Button fx:id="deleteButton" styleClass="danger-button" text="Delete Selected Course" />
+                  <Button fx:id="backButton" styleClass="secondary-button" text="Back to Dashboard" />
+               </children>
+            </HBox>
+         </children>
+         <padding>
+            <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+         </padding>
+      </VBox>
+   </center>
+</BorderPane>
